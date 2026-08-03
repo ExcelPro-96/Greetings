@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A harmless fake hacked screen that turns into a graduation surprise." />
+  <meta name="theme-color" content="#050607" />
+  <title>Critical Security Breach</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="launch-screen" id="launchScreen">
+    <div class="launch-card">
+      <div class="launch-icon" aria-hidden="true">▶</div>
+      <p class="launch-eyebrow">PRIVATE MESSAGE</p>
+      <h1>Tap to Continue</h1>
+      <p>Something exciting is waiting for you — tap below to unlock the surprise!</p>
+      <button id="launchButton" type="button">Open Message</button>
+      <small></small>
+    </div>
+  </div>
+
+  <main class="screen hidden" id="mainScreen" aria-live="polite">
+    <section class="panel scan-panel" id="scanPanel">
+      <div class="warning-pulse" aria-hidden="true">⚠</div>
+      <p class="eyebrow danger">CRITICAL SYSTEM BREACH</p>
+      <h1 class="glitch" data-text="YOU ARE HACKED!">YOU ARE HACKED!</h1>
+      <p class="exposed">ALL YOUR FILES ARE EXPOSED.</p>
+      <p class="status" id="statusText">Unauthorized access detected. Launching emergency scan...</p>
+
+      <div class="voice-warning" id="voiceHint">If you do not hear the voice, tap anywhere once to enable audio.</div>
+
+      <div class="progress-wrap" role="progressbar" aria-label="Fake hack progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressWrap">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+
+      <div class="progress-row">
+        <strong id="percentText">0%</strong>
+        <span id="fileText">Connecting to remote scanner...</span>
+      </div>
+
+      <div class="log" id="scanLog" aria-label="Simulated breach log"></div>
+      <p class="fake-note">Emergency response is running. Do not close the browser window.</p>
+    </section>
+
+    <section class="birthday hidden" id="birthdayPanel">
+      <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+      <div class="balloons" aria-hidden="true">
+        <span>🎓</span><span>✨</span><span>📜</span><span>🎉</span><span>🏅</span>
+      </div>
+
+      <div class="birthday-card">
+        <div class="cake" aria-hidden="true">🎓</div>
+        <p class="surprise-label">MISSION COMPLETE!</p>
+        <h1 class="birthday-title">CONGRATS, SHANE!</h1>
+        <p class="prank-message">Prank lang, Shane! Walang na-hack — na-hijack lang namin ang attention mo. 😆</p>
+        <p class="wish">Congrats, Shane! Officially naka-graduate ka na — survivor ng puyat, deadlines, terror profs, at groupmates na “seen” lang ang ambag. Welcome to the next level: <strong>adulting</strong>, where the exams are replaced by bills. We’re super proud of you — keep shining and enjoy the moment! 🎓😂</p>
+        <p class="from-line">— Greeting from <strong>Wing</strong> 💙</p>
+
+        <div class="music-indicator" id="musicIndicator">
+          <span class="music-icon" aria-hidden="true">♫</span>
+          <span>Playing graduation surprise audio...</span>
+        </div>
+
+        <div class="birthday-actions">
+          <button class="party-button" id="replayAudioButton" type="button">Play Graduation Audio Again</button>
+          <button class="secondary-button" id="restartButton" type="button">Replay Prank</button>
+          <button class="exit-button" id="exitFullscreenButton" type="button">Exit Fullscreen</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <noscript>
+    <p class="noscript">JavaScript is required to run this harmless birthday prank.</p>
+  </noscript>
+
+  <script src="script.js"></script>
+</body>
+</html>
